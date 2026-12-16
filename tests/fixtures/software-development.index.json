@@ -525,6 +525,57 @@
       ]
     },
     {
+      "prefix": "REQ",
+      "type": "Request",
+      "paths": [
+        "requests/REQ-*/REQ-*.md"
+      ],
+      "required-fields": [
+        "id",
+        "title",
+        "status"
+      ],
+      "statuses": [
+        "received",
+        "in-analysis",
+        "analyzed",
+        "closed",
+        "discarded"
+      ],
+      "required-blocks": [
+        {
+          "en": "Request",
+          "es": "Pedido"
+        }
+      ]
+    },
+    {
+      "prefix": "S",
+      "type": "Signal",
+      "paths": [
+        "signals/S-*.md"
+      ],
+      "required-fields": [
+        "id",
+        "title",
+        "status",
+        "kind",
+        "artifact",
+        "role"
+      ],
+      "statuses": [
+        "open",
+        "resolved",
+        "discarded"
+      ],
+      "required-blocks": [
+        {
+          "en": "Observed",
+          "es": "Observado"
+        }
+      ]
+    },
+    {
       "prefix": "C",
       "type": "Question",
       "paths": [
@@ -637,7 +688,8 @@
       "Vigente",
       "in-analysis",
       "closed",
-      "in-progress"
+      "in-progress",
+      "received"
     ],
     "obsolete": [
       "superseded",
